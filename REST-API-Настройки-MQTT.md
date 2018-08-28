@@ -20,4 +20,4 @@
 
 #### Ответ
 
-```{"on_off":"1","server_mqtt":"","port":"","username_mqtt":"","password_mqtt":"","name":"switch","group":"room1","device_level":"/home/room1/switch/sonoff-s20","room_level":"/home/room1/sonoff-s20","house_level":"/home/sonoff-s20"} ```
+```{"on_off":"1","server_mqtt":"","port":"","username_mqtt":"","password_mqtt":"","name":"switch","group":"room1","device_level":"/home/room1/socket/sonoff-s20","room_level":"/home/room1/sonoff-s20","house_level":"/home/sonoff-s20"} ```
