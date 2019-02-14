@@ -5,6 +5,10 @@
 - status 0 - OFF 1 - ON
 
 ## Например
+### activated - откуда было выполнено действие:
+- 0-Кнопка
+- 1-Web
+- 2-Mqtt
 ### (Уровень устройства)
 #### Включение
 `Topic /home/room1/socket/sonoff-s20/relay`
